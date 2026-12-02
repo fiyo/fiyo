@@ -1,10 +1,9 @@
 {
   "user": "fiyo",
-  "updated": "2026-12-01 17:27 UTC",
-  "start": "2025-12-02",
-  "end": "2026-12-01",
+  "updated": "2026-12-02 22:46 UTC",
+  "start": "2025-12-03",
+  "end": "2026-12-02",
   "days": {
-    "2025-12-02": 0,
     "2025-12-03": 0,
     "2025-12-04": 0,
     "2025-12-05": 0,
@@ -368,7 +367,8 @@
     "2026-11-28": 0,
     "2026-11-29": 0,
     "2026-11-30": 0,
-    "2026-12-01": 0
+    "2026-12-01": 0,
+    "2026-12-02": 1
   },
   "calendar_precision": "每日精确贡献数",
   "activity": {
@@ -388,8 +388,8 @@
     "fiyo/DBCheck": 20,
     "fiyo/fiyo.github.io": 2,
     "fiyo/RaccoonX-website": 2,
-    "fiyo/DBCheck-website": 1,
-    "fiyo/dbcheck-skill": 1
+    "fiyo/dbcheck-skill": 1,
+    "fiyo/DBCheck-website": 1
   },
   "commit_sample": 76,
   "commit_total": 76,
@@ -397,8 +397,8 @@
   "sources": [
     "https://github.com/users/fiyo/contributions",
     "https://api.github.com/users/fiyo/repos?type=owner&per_page=100",
-    "https://api.github.com/search/commits?q=author%3Afiyo%20committer-date%3A2025-12-02..2026-12-01%20is%3Apublic",
-    "https://api.github.com/search/issues?q=author%3Afiyo%20created%3A2025-12-02..2026-12-01%20is%3Apublic"
+    "https://api.github.com/search/commits?q=author%3Afiyo%20committer-date%3A2025-12-03..2026-12-02%20is%3Apublic",
+    "https://api.github.com/search/issues?q=author%3Afiyo%20created%3A2025-12-03..2026-12-02%20is%3Apublic"
   ],
   "definitions": {
     "calendar": "GitHub 公开贡献日历最近 365 天，遵循 GitHub 贡献计入规则，不含私有仓库贡献。",
